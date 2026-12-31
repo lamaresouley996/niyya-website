@@ -370,9 +370,9 @@
             <p class="max-w-md font-body text-body-md text-on-surface-variant">A guided daily rhythm built for clarity from morning intention to evening reflection.</p>
           </div>
 
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-stretch">
             <!-- Interactive Preview Card -->
-            <div id="step-preview" class="lg:col-span-6 rounded-md bg-surface border border-outline p-lg flex flex-col gap-md">
+            <div id="step-preview" class="lg:col-span-6 lg:h-full rounded-md bg-surface border border-outline p-lg flex flex-col gap-md">
               <div class="flex items-center justify-between pb-sm border-b border-outline-variant">
                 <span id="step-preview-tag" class="px-sm py-0.5 rounded-full bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold">STEP 01 · PILLARS</span>
                 <span class="font-mono text-mono-sm text-on-surface-variant">Interactive Preview</span>
@@ -400,8 +400,8 @@
             </div>
 
             <!-- 3 Steps List -->
-            <div class="lg:col-span-6 flex flex-col gap-sm">
-              <button type="button" data-step="0" aria-controls="step-preview" aria-pressed="true" class="step-btn text-left rounded-md bg-surface border border-primary p-md flex items-start gap-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <div class="lg:col-span-6 flex flex-col gap-sm lg:grid lg:grid-rows-3 lg:h-full">
+              <button type="button" data-step="0" aria-controls="step-preview" aria-pressed="true" class="step-btn text-left rounded-md bg-surface border border-primary p-md flex items-start gap-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary lg:h-full">
                 <span class="w-8 h-8 rounded-full bg-accent-lime text-on-accent-lime font-mono text-mono-sm font-semibold flex items-center justify-center shrink-0">01</span>
                 <div>
                   <p class="font-headline text-headline-md text-on-surface">Simple Pillar Setup</p>
@@ -409,7 +409,7 @@
                 </div>
               </button>
 
-              <button type="button" data-step="1" aria-controls="step-preview" aria-pressed="false" class="step-btn text-left rounded-md bg-surface border border-outline-variant p-md flex items-start gap-md hover:border-outline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <button type="button" data-step="1" aria-controls="step-preview" aria-pressed="false" class="step-btn text-left rounded-md bg-surface border border-outline-variant p-md flex items-start gap-md hover:border-outline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary lg:h-full">
                 <span class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface font-mono text-mono-sm font-semibold flex items-center justify-center shrink-0">02</span>
                 <div>
                   <p class="font-headline text-headline-md text-on-surface">Plan Daily Intentions</p>
@@ -417,7 +417,7 @@
                 </div>
               </button>
 
-              <button type="button" data-step="2" aria-controls="step-preview" aria-pressed="false" class="step-btn text-left rounded-md bg-surface border border-outline-variant p-md flex items-start gap-md hover:border-outline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <button type="button" data-step="2" aria-controls="step-preview" aria-pressed="false" class="step-btn text-left rounded-md bg-surface border border-outline-variant p-md flex items-start gap-md hover:border-outline focus:outline-none focus-visible:ring-2 focus-visible:ring-primary lg:h-full">
                 <span class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface font-mono text-mono-sm font-semibold flex items-center justify-center shrink-0">03</span>
                 <div>
                   <p class="font-headline text-headline-md text-on-surface">Execute in Calm Focus</p>
